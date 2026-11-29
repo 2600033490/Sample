@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Hospital Patient Appointment Management Website">
+
+    <meta name="author" content="Hospital Management">
+
+    <title>City Care Hospital | Patient Appointment</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f3f7fa;
+            color: #222;
+        }
+
+        header {
+            background-color: #087e8b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+        }
+
+        nav {
+            background-color: #07515a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 25px auto;
+            padding: 20px;
+        }
+
+        section, article, aside {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #087e8b;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #07515a;
+            margin-bottom: 8px;
+        }
+
+        article {
+            border-left: 5px solid #087e8b;
+            margin-top: 15px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #777;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        fieldset {
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            padding: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #07515a;
+            padding: 5px;
+        }
+
+        input[type="radio"] {
+            width: auto;
+            margin-right: 8px;
+        }
+
+        button {
+            background-color: #087e8b;
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #07515a;
+        }
+
+        a:focus,
+        input:focus,
+        select:focus,
+        textarea:focus,
+        button:focus {
+            outline: 3px solid #e59b25;
+            outline-offset: 3px;
+        }
+
+        aside {
+            background-color: #e4f5f5;
+            border-left: 5px solid #087e8b;
+        }
+
+        #successMessage {
+            color: #08733b;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #07515a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 8px;
+            }
+
+            main {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Your Health, Our Priority</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#appointment">Book Appointment</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to City Care Hospital</h2>
+
+            <p>
+                City Care Hospital provides quality healthcare services
+                with experienced doctors and modern medical facilities.
+                Our goal is to provide the best treatment for every patient.
+            </p>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2>Our Medical Services</h2>
+
+            <article>
+                <h3>General Medicine</h3>
+                <p>Diagnosis and treatment of common health problems.</p>
+            </article>
+
+            <article>
+                <h3>Cardiology</h3>
+                <p>Specialized care for heart-related conditions.</p>
+            </article>
+
+            <article>
+                <h3>Orthopedics</h3>
+                <p>Treatment of bone, joint and muscle problems.</p>
+            </article>
+
+            <article>
+                <h3>Pediatrics</h3>
+                <p>Healthcare services for infants and children.</p>
+            </article>
+        </section>
+
+        <!-- Doctors Section -->
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+
+            <article>
+                <h3>Dr. Rahul Sharma</h3>
+                <p>Specialization: General Physician</p>
+                <p>Experience: 10 Years</p>
+            </article>
+
+            <article>
+                <h3>Dr. Priya Reddy</h3>
+                <p>Specialization: Cardiologist</p>
+                <p>Experience: 8 Years</p>
+            </article>
+
+            <article>
+                <h3>Dr. Arjun Kumar</h3>
+                <p>Specialization: Orthopedic Specialist</p>
+                <p>Experience: 12 Years</p>
+            </article>
+        </section>
+
+        <!-- Aside -->
+        <aside>
+            <h2>Important Information</h2>
+            <p>
+                Patients are requested to book appointments in advance.
+                Please arrive 15 minutes before your scheduled appointment.
+            </p>
+        </aside>
+
+        <!-- Appointment Form -->
+        <section id="appointment">
+
+            <h2>Patient Appointment Form</h2>
+
+            <form id="appointmentForm">
+
+                <label for="patientName">Patient Name:</label>
+                <input
+                    type="text"
+                    id="patientName"
+                    name="patientName"
+                    placeholder="Enter patient name"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter email address"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="phone">Phone Number:</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Enter 10-digit phone number"
+                    pattern="[0-9]{10}"
+                    autocomplete="tel"
+                    required
+                >
+
+                <label for="age">Patient Age:</label>
+                <input
+                    type="number"
+                    id="age"
+                    name="age"
+                    min="1"
+                    max="120"
+                    required
+                >
+
+                <fieldset>
+                    <legend>Gender:</legend>
+
+                    <label>
+                        <input type="radio" name="gender"
+                               value="Male" required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                               value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                               value="Other">
+                        Other
+                    </label>
+                </fieldset>
+
+                <label for="department">Select Department:</label>
+                <select id="department" name="department" required>
+                    <option value="">Choose Department</option>
+                    <option value="General Medicine">General Medicine</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Orthopedics">Orthopedics</option>
+                    <option value="Pediatrics">Pediatrics</option>
+                </select>
+
+                <label for="doctor">Select Doctor:</label>
+                <select id="doctor" name="doctor" required>
+                    <option value="">Choose Doctor</option>
+                    <option value="Dr. Rahul Sharma">Dr. Rahul Sharma</option>
+                    <option value="Dr. Priya Reddy">Dr. Priya Reddy</option>
+                    <option value="Dr. Arjun Kumar">Dr. Arjun Kumar</option>
+                </select>
+
+                <label for="date">Appointment Date:</label>
+                <input
+                    type="date"
+                    id="date"
+                    name="date"
+                    required
+                >
+
+                <label for="time">Appointment Time:</label>
+                <select id="time" name="time" required>
+                    <option value="">Choose Time</option>
+                    <option value="09:00 AM">09:00 AM</option>
+                    <option value="10:00 AM">10:00 AM</option>
+                    <option value="11:00 AM">11:00 AM</option>
+                    <option value="02:00 PM">02:00 PM</option>
+                    <option value="03:00 PM">03:00 PM</option>
+                    <option value="04:00 PM">04:00 PM</option>
+                </select>
+
+                <label for="reason">Reason for Appointment:</label>
+                <textarea
+                    id="reason"
+                    name="reason"
+                    rows="4"
+                    placeholder="Describe your reason for appointment"
+                    required
+                ></textarea>
+
+                <button type="submit">Book Appointment</button>
+
+                <p id="successMessage"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Address: City Care Hospital, Main Road</p>
+            <p>Phone: 9876543210</p>
+            <p>Email: citycare@example.com</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 City Care Hospital. All Rights Reserved.</p>
+        <p>Designed for Patient Appointment Management.</p>
+    </footer>
+
+    <!-- JavaScript Validation -->
+    <script>
+        const form = document.getElementById("appointmentForm");
+        const successMessage =
+            document.getElementById("successMessage");
+
+        const dateInput = document.getElementById("date");
+
+        // Prevent selection of past dates
+        const today = new Date();
+        const localDate = new Date(
+            today.getTime() - today.getTimezoneOffset() * 60000
+        ).toISOString().split("T")[0];
+
+        dateInput.min = localDate;
+
+        // Form submission and validation
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+
+            successMessage.textContent =
+                "Appointment booked successfully!";
+
+            form.reset();
+            dateInput.min = localDate;
+        });
+    </script>
+
+</body>
+</html>

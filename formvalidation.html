@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+        Username :<br>
+        <input type="text" name="username" id="username">
+        <p id="userError" style="color:red;"></p>
+
+        Password :<br>
+        <input type="password" name="password" id="password">
+        <p id="passError" style="color:red;"></p>
+
+        Email :<br>
+        <input type="text" name="email" id="email">
+        <p id="emailError" style="color:red;"></p>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p id="result"></p>
+
+    <script src="formvalidation.js"></script>
+
+</body>
+</html>

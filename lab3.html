@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Foodie - Online Food Ordering</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        /* Header using Flexbox */
+        header {
+            background: #ff5722;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Main section */
+        .container {
+            padding: 30px 5%;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        /* Restaurant Grid */
+        .restaurant-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            container-type: inline-size;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 8px #ccc;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 5px 15px #999;
+        }
+
+        .food {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #ff5722;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin: 8px 0;
+        }
+
+        button {
+            background: #ff5722;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d84315;
+        }
+
+        /* Tablet */
+        @media (max-width: 768px) {
+            .restaurant-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .restaurant-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Container Query */
+        @container (max-width: 500px) {
+            .card {
+                padding: 12px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🍔 Foodie</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Restaurants</a>
+            <a href="#">Menu</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <h2>Explore Restaurants</h2>
+
+        <div class="restaurant-list">
+
+            <div class="card">
+                <div class="food">🍕</div>
+                <h3>Pizza Palace</h3>
+                <p>Italian Food</p>
+                <p>Rating: ⭐ 4.5</p>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <div class="food">🍔</div>
+                <h3>Burger House</h3>
+                <p>Fast Food</p>
+                <p>Rating: ⭐ 4.3</p>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <div class="food">🍜</div>
+                <h3>Noodle Corner</h3>
+                <p>Chinese Food</p>
+                <p>Rating: ⭐ 4.4</p>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <div class="food">🍛</div>
+                <h3>Spicy Kitchen</h3>
+                <p>Indian Food</p>
+                <p>Rating: ⭐ 4.6</p>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <div class="food">🍣</div>
+                <h3>Sushi World</h3>
+                <p>Japanese Food</p>
+                <p>Rating: ⭐ 4.2</p>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <div class="food">🍰</div>
+                <h3>Sweet Treats</h3>
+                <p>Desserts</p>
+                <p>Rating: ⭐ 4.7</p>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
